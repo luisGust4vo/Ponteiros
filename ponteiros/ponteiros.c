@@ -13,6 +13,7 @@ int main() {
     printf("Valor do segundo numero: %d\n", valorDoSegundoNumero);
     printf("Endereco de memoria do segundo numero: %p\n", &valorDoSegundoNumero);
     printf("Endereco de memoria da primeira letra: %p\n", &segundaLetra);
+    printf("Valor da primeira letra: %c\n", *primeiraLetra);
 
     return 0; 
 } 
